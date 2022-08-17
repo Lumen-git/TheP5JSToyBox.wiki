@@ -5,8 +5,8 @@ Here you can find documentation, explanation, and design notes of each project a
 This page will be constantly updating, but may be a bit behind the repo at times
 
 ## Pages
-* [2D Lorenz]()
+* [2D Lorenz](https://github.com/Lumen-git/TheP5JSToyBox/wiki/2D-Lorenz)
 * [Fly-over]()
 * [Game Of Life]()
 * [Powders](https://github.com/Lumen-git/TheP5JSToyBox/wiki/Powders)
-* [Wireworld]()
+* [Wireworld](https://github.com/Lumen-git/TheP5JSToyBox/wiki/Wireworld)
