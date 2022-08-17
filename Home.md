@@ -1,0 +1,5 @@
+# Welcome to the TheP5JSToyBox wiki!
+
+Here you can find documentation, explanation, and design notes of each project and concept I've worked on for the Toy Box.
+
+This page will be constantly updating, but may be a bit behind the repo at times
